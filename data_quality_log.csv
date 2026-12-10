@@ -1,0 +1,21 @@
+step,issue,records_affected,action
+0. Load,Raw rows loaded,52648,-
+1. Duplicates,Exact duplicate rows,675,Dropped (kept first occurrence)
+1. Duplicates,Repeated transaction_id after exact-dup removal,0,Dropped
+2. Standardise,Category spelling/case/whitespace/'and' vs '&' variants,6335,"Trimmed, title-cased, '&' unified"
+2. Standardise,Order status case variants,4080,Title-cased
+2. Standardise,"Payment method aliases (COD, upi, credit card ...)",1562,Mapped to 6 canonical values
+2. Standardise,"City aliases / casing (Bangalore, Bombay, lower-case ...)",3426,Mapped to canonical city names
+3. Dates,"Non-ISO date formats (dd/mm/yyyy, 'Mon dd, yyyy')",5705,Parsed to a single datetime type
+3. Dates,Missing order_date,155,Recovered 114 from sibling lines of same order_id
+3. Dates,"Missing order_date, unrecoverable",41,Dropped
+4. Numeric,Discount stored as text with '%',310,"Stripped '%', cast to number"
+4. Numeric,Missing discount_pct,778,Filled with 0 (assumed no discount)
+4. Numeric,Missing unit_price,207,Filled from product master (mode by product_id)
+4. Numeric,Missing unit_cost,207,Filled from product master (mode by product_id)
+5. Missing,Missing product_name,259,Filled from product master (mode by product_id)
+5. Missing,Missing segment,1559,Filled from the customer's other orders (1510 fixed); 49 set to 'Unknown'
+5. Missing,Missing city,1039,Filled from the customer's other orders (1012 fixed); 27 set to 'Unknown'
+5. Missing,Missing payment_method,1039,Filled from other lines of the same order (710 fixed); 329 set to 'Unknown'
+6. Validation,"Rows with qty<=0, price<=0 or discount outside 0-100",0,None found
+7. Output,Clean rows written,51932,data/clean/fact_orders.csv

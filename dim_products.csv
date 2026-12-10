@@ -1,0 +1,121 @@
+product_id,product_name,category,sub_category,list_price,unit_cost,list_margin_pct
+P1000,Nova X1,Electronics,Smartphones,16520.0,13522.24,18.1
+P1001,Pixel Edge,Electronics,Smartphones,33070.0,26643.45,19.4
+P1002,Orbit 5G,Electronics,Smartphones,45470.0,36701.74,19.3
+P1003,Zen Pro,Electronics,Smartphones,49150.0,37731.81,23.2
+P1004,Apex Lite,Electronics,Smartphones,53210.0,41877.5,21.3
+P1005,Bass Boom Buds,Electronics,Headphones,3840.0,2970.76,22.6
+P1006,Studio Over-Ear,Electronics,Headphones,4440.0,3522.14,20.7
+P1007,Sport Neckband,Electronics,Headphones,6080.0,4644.08,23.6
+P1008,ANC Elite,Electronics,Headphones,7550.0,6112.92,19.0
+P1009,Kids Safe Headset,Electronics,Headphones,8400.0,6702.36,20.2
+P1010,FitBand 3,Electronics,Smartwatches,6610.0,5100.79,22.8
+P1011,Chrono Smart,Electronics,Smartwatches,11860.0,9345.72,21.2
+P1012,Pulse Active,Electronics,Smartwatches,12120.0,9243.05,23.7
+P1013,Trail GPS Watch,Electronics,Smartwatches,13610.0,10469.59,23.1
+P1014,Lite Tracker,Electronics,Smartwatches,14620.0,11710.37,19.9
+P1015,Wireless Mouse,Electronics,Laptop Accessories,1570.0,1211.05,22.9
+P1016,Mech Keyboard,Electronics,Laptop Accessories,1730.0,1328.29,23.2
+P1017,USB-C Hub,Electronics,Laptop Accessories,2090.0,1648.05,21.1
+P1018,Laptop Stand,Electronics,Laptop Accessories,3080.0,2382.73,22.6
+P1019,Webcam HD,Electronics,Laptop Accessories,3880.0,3104.73,20.0
+P1020,Slim Fit Shirt,Fashion,Mens Wear,1510.0,852.22,43.6
+P1021,Chino Trousers,Fashion,Mens Wear,1870.0,992.97,46.9
+P1022,Denim Jacket,Fashion,Mens Wear,2630.0,1375.66,47.7
+P1023,Polo T-Shirt,Fashion,Mens Wear,3010.0,1669.34,44.5
+P1024,Formal Blazer,Fashion,Mens Wear,3010.0,1538.65,48.9
+P1025,Cotton Kurti,Fashion,Womens Wear,730.0,410.59,43.8
+P1026,Maxi Dress,Fashion,Womens Wear,1560.0,837.27,46.3
+P1027,Palazzo Set,Fashion,Womens Wear,3560.0,1941.98,45.4
+P1028,Silk Saree,Fashion,Womens Wear,3730.0,1906.72,48.9
+P1029,Denim Jeans,Fashion,Womens Wear,4080.0,2077.38,49.1
+P1030,Running Shoes,Fashion,Footwear,3250.0,1768.93,45.6
+P1031,Leather Loafers,Fashion,Footwear,3740.0,2037.31,45.5
+P1032,Casual Sneakers,Fashion,Footwear,4100.0,2149.7,47.6
+P1033,Sandals,Fashion,Footwear,4280.0,2150.55,49.8
+P1034,Formal Oxfords,Fashion,Footwear,4780.0,2557.0,46.5
+P1035,Leather Wallet,Fashion,Accessories,428.0,223.63,47.8
+P1036,Sunglasses,Fashion,Accessories,770.0,403.09,47.7
+P1037,Backpack,Fashion,Accessories,810.0,447.89,44.7
+P1038,Analog Watch,Fashion,Accessories,1200.0,653.48,45.5
+P1039,Belt,Fashion,Accessories,2180.0,1226.71,43.7
+P1040,Non-Stick Pan Set,Home & Kitchen,Cookware,590.0,387.22,34.4
+P1041,Pressure Cooker,Home & Kitchen,Cookware,1170.0,819.66,29.9
+P1042,Cast Iron Skillet,Home & Kitchen,Cookware,2130.0,1453.37,31.8
+P1043,Steel Tawa,Home & Kitchen,Cookware,3160.0,2089.67,33.9
+P1044,Casserole Set,Home & Kitchen,Cookware,3760.0,2575.87,31.5
+P1045,Mixer Grinder,Home & Kitchen,Appliances,3100.0,2151.77,30.6
+P1046,Air Fryer,Home & Kitchen,Appliances,4670.0,3153.78,32.5
+P1047,Electric Kettle,Home & Kitchen,Appliances,5500.0,3608.75,34.4
+P1048,Induction Cooktop,Home & Kitchen,Appliances,6180.0,4068.05,34.2
+P1049,Toaster,Home & Kitchen,Appliances,8810.0,6319.7,28.3
+P1050,Wall Art Frame,Home & Kitchen,Decor,1820.0,1274.33,30.0
+P1051,Table Lamp,Home & Kitchen,Decor,4290.0,2923.44,31.9
+P1052,Cushion Covers,Home & Kitchen,Decor,4740.0,3171.33,33.1
+P1053,Wall Clock,Home & Kitchen,Decor,5480.0,3598.98,34.3
+P1054,Indoor Planter,Home & Kitchen,Decor,5820.0,4150.72,28.7
+P1055,Airtight Container Set,Home & Kitchen,Storage,740.0,525.37,29.0
+P1056,Shoe Rack,Home & Kitchen,Storage,810.0,569.51,29.7
+P1057,Wardrobe Organizer,Home & Kitchen,Storage,1090.0,763.4,30.0
+P1058,Spice Rack,Home & Kitchen,Storage,1500.0,1020.37,32.0
+P1059,Laundry Basket,Home & Kitchen,Storage,1840.0,1276.8,30.6
+P1060,Vitamin C Serum,Beauty & Personal Care,Skincare,344.0,185.59,46.0
+P1061,Sunscreen SPF50,Beauty & Personal Care,Skincare,440.0,231.61,47.4
+P1062,Moisturizer,Beauty & Personal Care,Skincare,1190.0,608.76,48.8
+P1063,Face Wash,Beauty & Personal Care,Skincare,1560.0,792.9,49.2
+P1064,Night Cream,Beauty & Personal Care,Skincare,1710.0,935.39,45.3
+P1065,Argan Shampoo,Beauty & Personal Care,Haircare,510.0,255.93,49.8
+P1066,Hair Oil,Beauty & Personal Care,Haircare,820.0,472.88,42.3
+P1067,Conditioner,Beauty & Personal Care,Haircare,1250.0,673.23,46.1
+P1068,Hair Mask,Beauty & Personal Care,Haircare,1260.0,708.9,43.7
+P1069,Serum Spray,Beauty & Personal Care,Haircare,1870.0,947.38,49.3
+P1070,Eau de Parfum,Beauty & Personal Care,Fragrance,2580.0,1345.1,47.9
+P1071,Body Mist,Beauty & Personal Care,Fragrance,2640.0,1390.03,47.3
+P1072,Deo Pack,Beauty & Personal Care,Fragrance,2660.0,1440.8,45.8
+P1073,Attar Roll-On,Beauty & Personal Care,Fragrance,3030.0,1621.39,46.5
+P1074,Gift Perfume Set,Beauty & Personal Care,Fragrance,4710.0,2363.14,49.8
+P1075,Beard Trimmer,Beauty & Personal Care,Grooming,700.0,387.65,44.6
+P1076,Shaving Kit,Beauty & Personal Care,Grooming,820.0,428.45,47.8
+P1077,Epilator,Beauty & Personal Care,Grooming,2350.0,1298.97,44.7
+P1078,Hair Dryer,Beauty & Personal Care,Grooming,3360.0,1875.42,44.2
+P1079,Grooming Combo,Beauty & Personal Care,Grooming,3620.0,2032.6,43.9
+P1080,Adjustable Dumbbells,Sports & Fitness,Gym Equipment,910.0,627.6,31.0
+P1081,Resistance Bands,Sports & Fitness,Gym Equipment,1510.0,1096.84,27.4
+P1082,Weight Bench,Sports & Fitness,Gym Equipment,2530.0,1833.39,27.5
+P1083,Kettlebell,Sports & Fitness,Gym Equipment,5260.0,3605.05,31.5
+P1084,Pull-Up Bar,Sports & Fitness,Gym Equipment,8290.0,6103.36,26.4
+P1085,Yoga Mat,Sports & Fitness,Yoga,740.0,491.06,33.6
+P1086,Yoga Block Set,Sports & Fitness,Yoga,990.0,687.86,30.5
+P1087,Foam Roller,Sports & Fitness,Yoga,1090.0,805.94,26.1
+P1088,Yoga Strap,Sports & Fitness,Yoga,1690.0,1235.95,26.9
+P1089,Meditation Cushion,Sports & Fitness,Yoga,2830.0,2037.28,28.0
+P1090,Trekking Backpack,Sports & Fitness,Outdoor,2550.0,1817.98,28.7
+P1091,Camping Tent,Sports & Fitness,Outdoor,3870.0,2669.88,31.0
+P1092,Water Bottle,Sports & Fitness,Outdoor,5520.0,3684.92,33.2
+P1093,Cycling Helmet,Sports & Fitness,Outdoor,6290.0,4527.18,28.0
+P1094,Hiking Boots,Sports & Fitness,Outdoor,6310.0,4297.09,31.9
+P1095,Compression Tights,Sports & Fitness,Sportswear,780.0,525.99,32.6
+P1096,Dry-Fit Tee,Sports & Fitness,Sportswear,880.0,623.0,29.2
+P1097,Track Pants,Sports & Fitness,Sportswear,1150.0,839.46,27.0
+P1098,Sports Bra,Sports & Fitness,Sportswear,2980.0,2013.63,32.4
+P1099,Running Shorts,Sports & Fitness,Sportswear,3300.0,2259.93,31.5
+P1100,Bestselling Novel,Books & Stationery,Books,165.0,105.33,36.2
+P1101,Self-Help Guide,Books & Stationery,Books,301.0,189.79,36.9
+P1102,Data Science Handbook,Books & Stationery,Books,680.0,458.46,32.6
+P1103,Kids Storybook,Books & Stationery,Books,970.0,610.85,37.0
+P1104,Cookbook,Books & Stationery,Books,1170.0,772.79,33.9
+P1105,Ruled Notebook Pack,Books & Stationery,Notebooks,184.0,124.96,32.1
+P1106,Hardbound Journal,Books & Stationery,Notebooks,382.0,240.85,37.0
+P1107,Spiral Planner,Books & Stationery,Notebooks,441.0,277.79,37.0
+P1108,Sticky Notes Set,Books & Stationery,Notebooks,452.0,313.78,30.6
+P1109,Sketchbook,Books & Stationery,Notebooks,498.0,324.6,34.8
+P1110,Watercolor Set,Books & Stationery,Art Supplies,640.0,444.15,30.6
+P1111,Acrylic Paint Kit,Books & Stationery,Art Supplies,670.0,416.73,37.8
+P1112,Brush Pen Set,Books & Stationery,Art Supplies,1030.0,684.35,33.6
+P1113,Canvas Board,Books & Stationery,Art Supplies,1360.0,912.18,32.9
+P1114,Colour Pencils,Books & Stationery,Art Supplies,1920.0,1206.67,37.2
+P1115,Gel Pen Box,Books & Stationery,Office Supplies,580.0,396.92,31.6
+P1116,Desk Organizer,Books & Stationery,Office Supplies,1520.0,999.23,34.3
+P1117,Stapler Pro,Books & Stationery,Office Supplies,2130.0,1454.32,31.7
+P1118,File Folder Set,Books & Stationery,Office Supplies,3270.0,2032.07,37.9
+P1119,Whiteboard,Books & Stationery,Office Supplies,3390.0,2131.4,37.1
