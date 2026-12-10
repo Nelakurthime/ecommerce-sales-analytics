@@ -60,3 +60,9 @@ Follow `powerbi/POWERBI_BUILD_GUIDE.md`: star-schema model, 20 DAX measures, fou
 - Cleaned and transformed raw data with Python and Excel, resolving duplicates, mixed date formats, inconsistent categories and missing values; documented every fix in a data-quality log.
 - Wrote SQL (CTEs, window functions) for revenue, profit margin, AOV, repeat-purchase rate, cohort retention and category performance.
 - Built an interactive Power BI dashboard with KPI cards, filters, sales trends and category views; identified that Electronics drives 52% of revenue at a 16% margin and that 40% of customers generate 74% of revenue, supporting discount and retention recommendations.
+
+## Dashboard preview
+![Executive Overview](screenshots/page1_overview.png)
+![Product Performance](screenshots/page2_products.png)
+![Customer Analytics](screenshots/page3_customers.png)
+![Returns](screenshots/page4_returns.png)
